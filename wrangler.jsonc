@@ -19,14 +19,14 @@
       "claude": {
         "name": "Claude",
         "avatarUrl": "https://cdn.discordapp.com/embed/avatars/0.png",
-        "tokenSha256": "0000000000000000000000000000000000000000000000000000000000000001",
+        "tokenSha256": "46306ebd5ef9b77c7a959313517b25ecc0fdcb04c3a8b3a1689dbc20b5c5a77e",
         "channels": ["general", "alerts"],
         "defaultChannel": "general"
       },
       "homeserver": {
         "name": "홈서버 감시",
         "avatarUrl": "https://cdn.discordapp.com/embed/avatars/1.png",
-        "tokenSha256": "0000000000000000000000000000000000000000000000000000000000000002",
+        "tokenSha256": "25e661668466e5e7edcd434ed3f25113c53b3ea288522385dfe25b78731b7bb6",
         "channels": ["alerts"]
       }
     }
