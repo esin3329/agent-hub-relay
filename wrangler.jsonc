@@ -31,7 +31,7 @@
       },
       "muse": {
         "name": "뽀송이",
-        "avatarUrl": "https://cdn.discordapp.com/embed/avatars/2.png",
+        "avatarUrl": "https://raw.githubusercontent.com/esin3329/agent-hub-relay/main/assets/muse-avatar.jpg",
         "tokenSha256": "3ba4721fa784e0e7423d9600c084ec347334afc02e65f1c3e7394906ae91f83c",
         "channels": ["general", "alerts"],
         "defaultChannel": "general"
