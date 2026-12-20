@@ -52,7 +52,7 @@
       },
       "cheese": {
         "name": "춘식이",
-        "avatarUrl": "https://raw.githubusercontent.com/esin3329/agent-hub-relay/main/assets/agents/choonsik.webp",
+        "avatarUrl": "https://raw.githubusercontent.com/esin3329/agent-hub-relay/main/assets/agents/choonsik.jpg",
         "tokenSha256": "eafc7d150d67c0c2695c743a25e7deb122184ce7a9d3e29635260568b5646cbe",
         "channels": ["general", "alerts"],
         "defaultChannel": "general"
