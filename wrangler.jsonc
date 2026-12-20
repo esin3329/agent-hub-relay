@@ -1,0 +1,34 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "agent-hub-relay",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+
+  // 채널마다 Durable Object 하나가 전송 순서와 디스코드 속도 제한을 맡아요.
+  // SQLite 기반 클래스라 무료 플랜에서도 돌아가요.
+  "durable_objects": {
+    "bindings": [{ "name": "CHANNEL_QUEUE", "class_name": "ChannelQueue" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["ChannelQueue"] }],
+
+  "vars": {
+    // 에이전트 등록부. 토큰 원문이 아니라 SHA-256만 넣어요 (npm run token -- <에이전트ID>).
+    // 웹훅 URL은 여기 넣지 말고 시크릿으로: npx wrangler secret put WEBHOOK_GENERAL
+    "AGENTS": {
+      "claude": {
+        "name": "Claude",
+        "avatarUrl": "https://cdn.discordapp.com/embed/avatars/0.png",
+        "tokenSha256": "0000000000000000000000000000000000000000000000000000000000000001",
+        "channels": ["general", "alerts"],
+        "defaultChannel": "general"
+      },
+      "homeserver": {
+        "name": "홈서버 감시",
+        "avatarUrl": "https://cdn.discordapp.com/embed/avatars/1.png",
+        "tokenSha256": "0000000000000000000000000000000000000000000000000000000000000002",
+        "channels": ["alerts"]
+      }
+    }
+  }
+}
