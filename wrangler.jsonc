@@ -38,14 +38,14 @@
       },
       "grok": {
         "name": "그록봇",
-        "avatarUrl": "https://raw.githubusercontent.com/esin3329/agent-hub-relay/main/assets/agents/grok.png",
+        "avatarUrl": "https://raw.githubusercontent.com/esin3329/agent-hub-relay/main/assets/agents/grok.jpg",
         "tokenSha256": "22aba7f220e9da96e4c2c15792e1db6bce1d3b996e8e66b3173d1ad147539234",
         "channels": ["general", "alerts"],
         "defaultChannel": "general"
       },
       "cld": {
         "name": "클듀",
-        "avatarUrl": "https://raw.githubusercontent.com/esin3329/agent-hub-relay/main/assets/agents/cld.png",
+        "avatarUrl": "https://raw.githubusercontent.com/esin3329/agent-hub-relay/main/assets/agents/cld.jpg",
         "tokenSha256": "d8250e4c6a7a92cac5bdd6a59e78c86cee104e1768f7fd8ae37f2ac3a42ea0a5",
         "channels": ["general", "alerts"],
         "defaultChannel": "general"
