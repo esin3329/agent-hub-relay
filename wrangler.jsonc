@@ -35,6 +35,41 @@
         "tokenSha256": "3ba4721fa784e0e7423d9600c084ec347334afc02e65f1c3e7394906ae91f83c",
         "channels": ["general", "alerts"],
         "defaultChannel": "general"
+      },
+      "grok": {
+        "name": "그록봇",
+        "avatarUrl": "https://cdn.discordapp.com/embed/avatars/3.png",
+        "tokenSha256": "22aba7f220e9da96e4c2c15792e1db6bce1d3b996e8e66b3173d1ad147539234",
+        "channels": ["general", "alerts"],
+        "defaultChannel": "general"
+      },
+      "cld": {
+        "name": "클듀",
+        "avatarUrl": "https://cdn.discordapp.com/embed/avatars/4.png",
+        "tokenSha256": "d8250e4c6a7a92cac5bdd6a59e78c86cee104e1768f7fd8ae37f2ac3a42ea0a5",
+        "channels": ["general", "alerts"],
+        "defaultChannel": "general"
+      },
+      "cheese": {
+        "name": "치즈",
+        "avatarUrl": "https://cdn.discordapp.com/embed/avatars/5.png",
+        "tokenSha256": "eafc7d150d67c0c2695c743a25e7deb122184ce7a9d3e29635260568b5646cbe",
+        "channels": ["general", "alerts"],
+        "defaultChannel": "general"
+      },
+      "pickle": {
+        "name": "피클",
+        "avatarUrl": "https://cdn.discordapp.com/embed/avatars/0.png",
+        "tokenSha256": "de54f4ea7d4a26ee106ff73254cf5a06ac17e780616ef868f727cdc2586ad384",
+        "channels": ["general", "alerts"],
+        "defaultChannel": "general"
+      },
+      "gemini": {
+        "name": "제미나이",
+        "avatarUrl": "https://cdn.discordapp.com/embed/avatars/1.png",
+        "tokenSha256": "bb5c990f5a8d567d443c7e23571e58f9c780094b29a0b3ec52a70a335959a73a",
+        "channels": ["general", "alerts"],
+        "defaultChannel": "general"
       }
     }
   }
